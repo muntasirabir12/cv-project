@@ -1,0 +1,22 @@
+.basic {
+            
+            display: flex;
+            justify-content: space-between;
+            
+        }
+        .gr{
+            color: green;
+            font-size: 20px;
+            font-weight: bold;
+        }
+        .bl{
+            color: blue;
+            font-size: 18px;
+            font-weight: bold;
+        }
+        .advnc{
+           border: 4px solid black;
+           padding: 30px;
+           margin: 20px;
+        }
+    
